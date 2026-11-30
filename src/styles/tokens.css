@@ -1,0 +1,119 @@
+/* ==========================================================================
+   THEME TOKENS — DARK (EXPERIMENTAL OBSIDIAN) & LIGHT (EDITORIAL IVORY)
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg-canvas: #0b0b0a;
+  --bg-surface: #131311;
+  --bg-surface-elevated: #1b1a17;
+  --bg-contrast: #f1ede4;
+  --surface-shadow: rgba(0, 0, 0, 0.35);
+
+  --text-primary: #f1ede4;
+  --text-secondary: #cdc7bc;
+  --text-muted: #918c82;
+  --text-on-contrast: #0b0b0a;
+
+  --accent: #e84c2b;
+  --accent-secondary: #e84c2b;
+  --accent-soft: rgba(232, 76, 43, 0.14);
+  --accent-ink: #f1ede4;
+
+  --rule: rgba(241, 237, 228, 0.14);
+  --rule-strong: rgba(241, 237, 228, 0.28);
+  --rule-subtle: rgba(241, 237, 228, 0.07);
+
+  /* Explicit Navigation & Drawer Tokens */
+  --nav-bg: rgba(11, 11, 10, 0.9);
+  --nav-drawer-bg: #0b0b0a;
+  --nav-text: #f1ede4;
+  --nav-text-secondary: #cdc7bc;
+  --nav-text-muted: #918c82;
+  --nav-border: rgba(241, 237, 228, 0.1);
+  --nav-border-scrolled: rgba(241, 237, 228, 0.28);
+  --nav-toggle-bg: #131311;
+  --nav-toggle-text: #f1ede4;
+  --nav-toggle-border: rgba(241, 237, 228, 0.28);
+  --nav-toggle-hover-bg: #f1ede4;
+  --nav-toggle-hover-text: #0b0b0a;
+
+  --backdrop-modal: rgba(8, 8, 7, 0.9);
+  --grain-opacity: 0.035;
+
+  /* Star Cursor Tokens */
+  --cursor-star: #e84c2b;
+  --cursor-trail: rgba(241, 237, 228, 0.55);
+  --cursor-pill-bg: #f1ede4;
+  --cursor-pill-text: #0b0b0a;
+  --cursor-pill-border: #f1ede4;
+
+  /* Typography */
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout */
+  --container-max: 1320px;
+  --gutter: clamp(1.125rem, 3vw, 2.75rem);
+  --section-gap: clamp(3.5rem, 6.5vw, 5.75rem);
+  --nav-height: 70px;
+
+  /* Motion */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 180ms;
+  --duration-base: 380ms;
+  --duration-slow: 640ms;
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+
+  /* Editorial Magazine Ivory + Klein Ultramarine + Terracotta Ochre */
+  --bg-canvas: #f5efe4;
+  --bg-surface: #ece4d5;
+  --bg-surface-elevated: #e2d8c5;
+  --bg-contrast: #161513;
+  --surface-shadow: rgba(22, 21, 19, 0.09);
+
+  --text-primary: #161513;
+  --text-secondary: #3f3b35;
+  --text-muted: #6e675e;
+  --text-on-contrast: #f5efe4;
+
+  --accent: #1c3fd6;
+  --accent-secondary: #c24d24;
+  --accent-soft: rgba(28, 63, 214, 0.1);
+  --accent-ink: #f5efe4;
+
+  --rule: rgba(22, 21, 19, 0.16);
+  --rule-strong: rgba(22, 21, 19, 0.34);
+  --rule-subtle: rgba(22, 21, 19, 0.08);
+
+  /* Explicit Navigation & Drawer Tokens */
+  --nav-bg: rgba(245, 239, 228, 0.92);
+  --nav-drawer-bg: #f5efe4;
+  --nav-text: #161513;
+  --nav-text-secondary: #3f3b35;
+  --nav-text-muted: #6e675e;
+  --nav-border: rgba(22, 21, 19, 0.14);
+  --nav-border-scrolled: rgba(22, 21, 19, 0.34);
+  --nav-toggle-bg: #ece4d5;
+  --nav-toggle-text: #161513;
+  --nav-toggle-border: rgba(22, 21, 19, 0.28);
+  --nav-toggle-hover-bg: #161513;
+  --nav-toggle-hover-text: #f5efe4;
+
+  --backdrop-modal: rgba(22, 21, 19, 0.82);
+  --grain-opacity: 0.045;
+
+  /* Star Cursor Tokens */
+  --cursor-star: #1c3fd6;
+  --cursor-trail: rgba(22, 21, 19, 0.5);
+  --cursor-pill-bg: #161513;
+  --cursor-pill-text: #f5efe4;
+  --cursor-pill-border: #161513;
+}
